@@ -10,9 +10,7 @@ const App: React.FC = () => {
   return (
     <Router>
       <div className="app">
-        <Header />
         <div className="main-content">
-          <Sidebar />
           <Routes>
             <Route path="/settings" element={<Settings />} />
             <Route path="/" element={<Dashboard />} />
