@@ -1,0 +1,60 @@
+.properties-panel {
+  width: 300px;
+  background: #f9f9f9;
+  border-left: 1px solid #ddd;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.properties-panel h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.element-info {
+  margin-bottom: 16px;
+  padding: 8px;
+  background: #e3f2fd;
+  border-radius: 4px;
+}
+
+.properties-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.property-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.property-item label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #555;
+}
+
+.property-item input {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.property-item input[type="color"] {
+  width: 50px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.no-selection {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 40px 20px;
+}
